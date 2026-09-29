@@ -1,9 +1,9 @@
 .husky/_
 /LICENSE
 **/_layouts/compress.html
-*.lock
-*.png
-*.webp
+**/*.lock
+**/*.png
+**/*.webp
 _site
 .jekyll-cache
 vendor
