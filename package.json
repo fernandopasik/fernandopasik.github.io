@@ -12,7 +12,7 @@
     "website"
   ],
   "scripts": {
-    "build": "jekyll build",
+    "build": "bundle exec jekyll build",
     "clean": "del _site .jekyll-cache Gemfile.lock",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -20,7 +20,7 @@
     "lint": "eslint && stylelint '**/*.scss'",
     "normalize": "cp -rf node_modules/normalize.css/normalize.css _sass/normalize.scss && prettier _sass/normalize.scss --write",
     "prepare": "husky",
-    "start": "jekyll serve",
+    "start": "bundle exec jekyll serve",
     "verify": "npm run format:check && npm run lint && npm run build"
   },
   "dependencies": {
