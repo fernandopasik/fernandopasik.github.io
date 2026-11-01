@@ -1,24 +1,24 @@
 {
-  "short_name": "F.E.Pasik",
-  "name": "Fernando Pasik",
-  "start_url": "/?homescreen=1",
-  "scope": "/",
-  "theme_color": "#429bff",
   "background_color": "#006be3",
   "display": "minimal-ui",
-  "orientation": "portrait",
   "icons": [
     {
-      "src": "fernando-pasik-big.png",
+      "purpose": "any maskable",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "fernando-pasik-big.png",
+      "type": "image/png"
     },
     {
-      "src": "fernando-pasik-small.png",
+      "purpose": "any maskable",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "fernando-pasik-small.png",
+      "type": "image/png"
     }
-  ]
+  ],
+  "name": "Fernando Pasik",
+  "orientation": "portrait",
+  "scope": "/",
+  "short_name": "F.E.Pasik",
+  "start_url": "/?homescreen=1",
+  "theme_color": "#429bff"
 }
