@@ -1,3 +1,4 @@
+/* eslint-disable no-console */
 const CACHE_FILES = ['/', '/index.html', '/icons.svg', '/fernando-pasik.webp'];
 
 self.addEventListener('install', (event) => {
