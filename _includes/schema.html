@@ -5,15 +5,15 @@
 		"@type": "Person",
 		"address": {
 			"@type": "PostalAddress",
+			"addressCountry": "United Kingdom",
 			"addressLocality": "London",
-			"addressRegion": "Greater London",
-			"addressCountry": "United Kingdom"
+			"addressRegion": "Greater London"
 		},
-		"name": "{{ data.name }}",
-		"jobTitle": "{{ data.jobTitle }}",
-		"image": "{{ data.url }}/{{ data.photo }}",
 		"description": "{{ data.description }}",
-		"url": "{{ data.url }}",
-		"sameAs": ["{{data.profiles | map: 'link' | join: '", "'}}"]
+		"image": "{{ data.url }}/{{ data.photo }}",
+		"jobTitle": "{{ data.jobTitle }}",
+		"name": "{{ data.name }}",
+		"sameAs": ["{{data.profiles | map: 'link' | join: '", "'}}"],
+		"url": "{{ data.url }}"
 	}
 </script>
