@@ -2,6 +2,7 @@
 **/_layouts/compress.html
 **/*.lock
 **/*.png
+**/*.svg
 **/*.webp
 _site
 .jekyll-cache
