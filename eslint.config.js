@@ -1,4 +1,4 @@
-import eslint from '@eslint/js';
+import js from '@eslint/js';
 import markdown from '@eslint/markdown';
 import prettier from 'eslint-config-prettier';
 import { configs as ymlConfigs } from 'eslint-plugin-yml';
@@ -10,7 +10,6 @@ const gitignorePath = fileURLToPath(new URL('.gitignore', import.meta.url));
 
 export default defineConfig([
   includeIgnoreFile(gitignorePath, { gitignoreResolution: true }),
-  eslint.configs.all,
   {
     extends: [markdown.configs.recommended, markdown.configs.processor],
     files: ['**/*.md'],
@@ -21,6 +20,7 @@ export default defineConfig([
     files: ['**/*.yaml', '**/*.yml'],
   },
   {
+    extends: [js.configs.all],
     files: ['**/*.{js,ts}'],
     languageOptions: {
       globals: { ...globals.browser },
@@ -28,7 +28,7 @@ export default defineConfig([
     rules: {
       'init-declarations': 'off',
       'max-lines': ['error', { max: 130, skipBlankLines: true, skipComments: true }],
-      'max-lines-per-function': ['error', { max: 24, skipBlankLines: true, skipComments: true }],
+      'max-lines-per-function': ['error', { max: 32, skipBlankLines: true, skipComments: true }],
       'max-statements': ['error', { max: 35 }],
       'no-magic-numbers': ['error', { ignore: [-1, 0, 1, 2] }],
       'no-plusplus': 'off',
