@@ -17,7 +17,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "postinstall": "npm run -s normalize",
-    "lint": "eslint && stylelint '**/*.scss'",
+    "lint": "stylelint '**/*.scss' && eslint",
     "normalize": "cp -rf node_modules/normalize.css/normalize.css _sass/normalize.scss && prettier _sass/normalize.scss --write",
     "prepare": "husky",
     "start": "bundle exec jekyll serve",
