@@ -29,8 +29,10 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
     "@eslint/markdown": "^9.1.0",
+    "@humanwhocodes/scsstree": "^0.1.1",
     "del-cli": "^8.0.1",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",

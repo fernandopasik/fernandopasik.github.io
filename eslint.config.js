@@ -1,5 +1,7 @@
+import css from '@eslint/css';
 import js from '@eslint/js';
 import markdown from '@eslint/markdown';
+import { scss } from '@humanwhocodes/scsstree';
 import prettier from 'eslint-config-prettier';
 import { configs as ymlConfigs } from 'eslint-plugin-yml';
 import { defineConfig, includeIgnoreFile } from 'eslint/config';
@@ -10,6 +12,14 @@ const gitignorePath = fileURLToPath(new URL('.gitignore', import.meta.url));
 
 export default defineConfig([
   includeIgnoreFile(gitignorePath, { gitignoreResolution: true }),
+  {
+    extends: ['css/recommended'],
+    files: ['**/*.{sass,scss}', '**/*.css'],
+    language: 'css/css',
+    languageOptions: { customSyntax: scss },
+    plugins: { css },
+    rules: { 'css/no-invalid-properties': ['error', { allowUnknownVariables: true }] },
+  },
   {
     extends: [markdown.configs.recommended, markdown.configs.processor],
     files: ['**/*.md'],
