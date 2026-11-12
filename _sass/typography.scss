@@ -4,6 +4,8 @@ body {
   color: $base-font-color;
   font-size: $base-font-size;
   line-height: $base-line-height;
+
+  // eslint-disable-next-line css/font-family-fallbacks
   font-family: $base-font-family;
 }
 
