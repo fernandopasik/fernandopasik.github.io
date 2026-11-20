@@ -56,5 +56,9 @@ export default defineConfig([
       'no-undefined': 'off',
     },
   },
+  {
+    files: ['*.config.@(js|ts)'],
+    languageOptions: { globals: { ...globals.nodeBuiltin } },
+  },
   prettier,
 ]);
