@@ -1,10 +1,11 @@
 .husky/_
+.jekyll-cache
 **/_layouts/compress.html
+**/*.ico
 **/*.lock
 **/*.png
 **/*.svg
 **/*.webp
 _site
-.jekyll-cache
 vendor
 security.txt
